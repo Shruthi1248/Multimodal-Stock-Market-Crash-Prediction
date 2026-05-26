@@ -1,0 +1,5 @@
+Model,Accuracy,F1,ROC_AUC,Precision,Recall
+FinBERT (Text),19.18,28.52,46.43,16.77,95.18
+CNN (Visual),83.67,62.62,92.14,51.15,80.72
+Tech Indicators,34.9,27.66,60.24,17.04,73.49
+Multimodal Attention Fusion,90.92,75.35,94.29,69.74,81.93
